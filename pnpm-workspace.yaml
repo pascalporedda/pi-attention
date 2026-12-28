@@ -2,9 +2,6 @@ allowBuilds:
   '@google/genai': false
   esbuild: false
   protobufjs: false
-catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@1.0.0
-  vite-plus: 1.0.0
 minimumReleaseAgeExclude:
   - '@earendil-works/chord@0.99.1'
   - '@earendil-works/pi-agent-core@0.99.1'
@@ -15,7 +12,7 @@ minimumReleaseAgeExclude:
   - '@earendil-works/pi-telemetry@0.99.1'
   - '@earendil-works/pi-tui@0.99.1'
 overrides:
-  vite@*: 'catalog:'
+  vite@*: npm:@voidzero-dev/vite-plus-core@1.0.0
 peerDependencyRules:
   allowAny:
     - vite
