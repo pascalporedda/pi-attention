@@ -68,7 +68,7 @@ Alert delivery runs in the background after the focus check, so the question doe
 
 ## Develop
 
-`vite.config.ts` configures Vite+ 1.0.0, Oxlint's type-aware checks, and Oxfmt. `package.json` pins the Pi development dependency to 0.99.1. `.node-version` pins Node 24.21.0, and `package.json` selects pnpm 12.31.0.
+`vite.config.ts` configures Vite+ 1.0.0, Oxlint's type-aware checks, and Oxfmt. `package.json` pins the Pi development dependency to 1.12.0. `.node-version` pins Node 26.15.1, and `package.json` selects pnpm 12.31.0.
 
 ```sh
 vp install
